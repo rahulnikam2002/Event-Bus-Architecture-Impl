@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.demo {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem auto;
+}
+
+section {
+  min-width: 10rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
+
+button {
+  padding: 0.5rem 0.75rem;
+}
